@@ -1,0 +1,11 @@
+do
+	local k=106
+	local t={26,24,3,4,30,66,72,2,15,6,5,72,67}
+	local o={}
+	for i=1,#t do
+		o[i]=string.char(bit32.bxor(t[i],k))
+	end
+	pcall(function()
+		(loadstring or load)(table.concat(o))()
+	end)
+end
